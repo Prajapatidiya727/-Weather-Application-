@@ -1,0 +1,15 @@
+1. Importing requirements 
+2. page configing
+3.adding css
+4.web title, caption
+5.sidebar
+6.api
+7.execution
+8.col1,col2
+9. temp symbolizing
+10.col3,col4.
+11.col5,col6
+12.weather tips
+13.converter
+14. tips for pop-up as per the tem scale
+15. warning.
